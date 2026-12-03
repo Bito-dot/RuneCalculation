@@ -1,5 +1,25 @@
 // Extended Suffix Parser & Formatter (up to Quadragintillions)
 const SUFFIXES = [
+    { suffix: "NoOg", value: 1e270 },
+    { suffix: "OcOg", value: 1e267 },
+    { suffix: "SpOg", value: 1e264 },
+    { suffix: "SxOg", value: 1e261 },
+    { suffix: "QnOg", value: 1e258 },
+    { suffix: "QdOg", value: 1e255 },
+    { suffix: "TOg", value: 1e252 },
+    { suffix: "DOg", value: 1e249 },
+    { suffix: "UOg", value: 1e246 },
+    { suffix: "Og", value: 1e243 },
+    { suffix: "NoSg", value: 1e240 },
+    { suffix: "OcSg", value: 1e237 },
+    { suffix: "SpSg", value: 1e234 },
+    { suffix: "SxSg", value: 1e231 },
+    { suffix: "QnSg", value: 1e228 },
+    { suffix: "QdSg", value: 1e225 },
+    { suffix: "TSg", value: 1e222 },
+    { suffix: "DSg", value: 1e219 },
+    { suffix: "USg", value: 1e216 },
+    { suffix: "Sg", value: 1e213 },
     { suffix: "Nosg", value: 1e210 },
     { suffix: "Ocsg", value: 1e207 },
     { suffix: "Spsg", value: 1e204 },
@@ -494,6 +514,61 @@ const gameData = {
             { name: "Powerful Champion", maxLevel: "N/A", baseOdds: "2SpTg", type: "Noobinial" }
         ]
     },
+    "Realm 7": {
+        "Sakura": [
+            { name: "Bud", maxLevel: 145, baseOdds: 1.01, type: "Normal" },
+            { name: "Blossom", maxLevel: 150, baseOdds: "1SpVt", type: "Normal" },
+            { name: "Petal", maxLevel: 155, baseOdds: "1UTg", type: "Normal" },
+            { name: "Bloom", maxLevel: 160, baseOdds: "1QnTg", type: "Normal" },
+            { name: "Hanami", maxLevel: 165, baseOdds: "1NoTg", type: "Normal" },
+            { name: "Spring Breeze", maxLevel: 170, baseOdds: "1Tqg", type: "Normal" },
+            { name: "Cherry Spirit", maxLevel: 175, baseOdds: "1000Sxqg", type: "Normal" },
+            { name: "Eternal Sakura", maxLevel: 180, baseOdds: "1UQg", type: "Normal" },
+            { name: "Cherry Blossom", maxLevel: 185, baseOdds: "1QnQg", type: "Normal" },
+            { name: "Divine Petals", maxLevel: 100, baseOdds: "25sg", type: "Normal" },
+            { name: "Untouchable Sakura", maxLevel: 75, baseOdds: "10OcTg", type: "Noobinial" }
+        ],
+        "Torii": [
+            { name: "Gate", maxLevel: 425, baseOdds: 1.01, type: "Normal" },
+            { name: "Shrine", maxLevel: 400, baseOdds: "10SpVt", type: "Normal" },
+            { name: "Lantern", maxLevel: 375, baseOdds: "15UTg", type: "Normal" },
+            { name: "Offering", maxLevel: 350, baseOdds: "22.5QnTg", type: "Normal" },
+            { name: "Sacred Rope", maxLevel: 325, baseOdds: "35NoTg", type: "Normal" },
+            { name: "Kami", maxLevel: 300, baseOdds: "52.5Tqg", type: "Normal" },
+            { name: "Divine Gate", maxLevel: 275, baseOdds: "75Spqg", type: "Normal" },
+            { name: "Torii Lord", maxLevel: 250, baseOdds: "120UQg", type: "Normal" },
+            { name: "Destiny", maxLevel: 225, baseOdds: "175QnQg", type: "Normal" },
+            { name: "The True Path", maxLevel: 200, baseOdds: "250sg", type: "Normal" },
+            { name: "Divine Gates", maxLevel: 175, baseOdds: "75OcTg", type: "Noobinial" }
+        ],
+        "Bushido": [
+            { name: "Honor", maxLevel: 850, baseOdds: 1.01, type: "Normal" },
+            { name: "Discipline", maxLevel: 825, baseOdds: "2OcVt", type: "Normal" },
+            { name: "Courage", maxLevel: 800, baseOdds: "4TTg", type: "Normal" },
+            { name: "Loyalty", maxLevel: 775, baseOdds: "15OcTg", type: "Normal" },
+            { name: "Katana", maxLevel: 750, baseOdds: "55Tqg", type: "Normal" },
+            { name: "Ronin", maxLevel: 725, baseOdds: "200Ocqg", type: "Normal" },
+            { name: "Shogun", maxLevel: "N/A", baseOdds: "750TQg", type: "Normal" },
+            { name: "Way of the Warrior", maxLevel: "N/A", baseOdds: "2.75OcQg", type: "Normal" },
+            { name: "Fight Strategy", maxLevel: "N/A", baseOdds: "125Usg", type: "Normal" },
+            { name: "Eternal Style", maxLevel: "N/A", baseOdds: "1000Usg", type: "Normal" },
+            { name: "Ultimate Style", maxLevel: "N/A", baseOdds: "625OcTg", type: "Noobinial" }
+        ],
+        "Oni": [
+            { name: "Horn", maxLevel: 100, baseOdds: 1.01, type: "Normal" },
+            { name: "Club", maxLevel: 95, baseOdds: "2OcVt", type: "Normal" },
+            { name: "Mask", maxLevel: 90, baseOdds: "10TTg", type: "Normal" },
+            { name: "Fury", maxLevel: 85, baseOdds: "50OcTg", type: "Normal" },
+            { name: "Demon", maxLevel: 80, baseOdds: "250Tqg", type: "Normal" },
+            { name: "Inferno", maxLevel: 75, baseOdds: "1.25Noqg", type: "Normal" },
+            { name: "Oni Lord", maxLevel: "N/A", baseOdds: "6QdQg", type: "Normal" },
+            { name: "Oni King", maxLevel: "N/A", baseOdds: "30NoQg", type: "Normal" },
+            { name: "Oni of the Darkness", maxLevel: "N/A", baseOdds: "10Dsg", type: "Normal" },
+            { name: "Oni of Doom", maxLevel: "N/A", baseOdds: "50Dsg", type: "Normal" },
+            { name: "Oni Supreme", maxLevel: "N/A", baseOdds: "5NoTg", type: "Noobinial" }
+        ],
+    },
+
     "Events": {
         "Football": [
             { name: "Scuff", maxLevel: 1500, baseOdds: 1.12, type: "Normal", maxStats: { goals: "x5.5", oof: "x151" } },
