@@ -254,7 +254,8 @@ const gameData = {
             { name: "Unrivaled", maxLevel: 12000, baseOdds: "1.0e138", type: "Normal", maxStats: { oof: "x12.5k", coin: "x10.8k", fire: "x3k", cash: "x3k", seaPoints: "x21", yang: "x3k", yin: "x2.4k" } },
             { name: "Unconquerable", maxLevel: 35000, baseOdds: "1.0e147", type: "Normal", maxStats: { oof: "x2.5k", runeBulk: "x1.05", seaPoints: "x35k", tierLuck: "x2k", swordDamage: "x6", yang: "x8.75k", yin: "x7k", coin: "x3.5k" } },
             { name: "Unforgettable", maxLevel: 100000, baseOdds: "1.0e156", type: "Normal", maxStats: { oof: "x1.5k", fire: "x1M", blaze: "x1M", cash: "x1M", tierLuck: "x10k", tierBulk: "x3", runeBulk: "x1.25", runeLuck: "x1.25" } },
-            { name: "Otherworldly", maxLevel: 15000, baseOdds: "1.5UTg", type: "Noobinial", maxStats: { oof: "x1k", tierLuck: "x10k", tierBulk: "x3.5", yin: "x375k", runeBulk: "x1.35", runeLuck: "x1.35", coin: "x375k", prismRuneBulk: "x1.25" } }
+            { name: "Otherworldly", maxLevel: 15000, baseOdds: "1.5UTg", type: "Noobinial", maxStats: { oof: "x1k", tierLuck: "x10k", tierBulk: "x3.5", yin: "x375k", runeBulk: "x1.35", runeLuck: "x1.35", coin: "x375k", prismRuneBulk: "x1.25" } },
+            { name: "Cosmic Origin", maxLevel: 10000, baseOdds: "10QdTg", type: "Noobinial", maxStats: { oof: "x101", tierLuck: "x101", tierBulk: "x1.5", authority: "x11", runeBulk: "x1.5", runeLuck: "x1.5", coin: "x100k", thunder: "x25" } },
         ]
     },
     "Realm 2": {
@@ -349,6 +350,7 @@ const gameData = {
             { name: "Giant Noob", maxLevel: 17500, baseOdds: "300QdVt", type: "Noobinial", maxStats: { oof: "x251", coin: "x176", shovelDamage: "x5k", spacePoints: "x1.75k", sand: "x17.5M", tierLuck: "x36", coral: "x17.5M" } },
             { name: "Colossal Noob", maxLevel: 12500, baseOdds: "1.5Tg", type: "Noobinial", maxStats: { oof: "x376", coin: "x251", shovelDamage: "x10k", coral: "x26", sand: "x6.25k", tierLuck: "x201", runeBulk: "x2", runeLuck: "x7.5" } },
             { name: "Biggest Noob of all time", maxLevel: 5000, baseOdds: "10Tg", type: "Noobinial", maxStats: { oof: "x2.5k", coin: "x501", coral: "x51", trashCash: "x500k", sand: "x5k", tierLuck: "x251", runeBulk: "x2.5", runeLuck: "x8.5" } },
+            { name: "The Ultimate Noob", maxLevel: 10000, baseOdds: "1QdTg", type: "Noobinial", maxStats: { oof: "x51", coin: "x1k", sand: "x10Qn", tierBulk: "x2", tierLuck: "x101", runeBulk: "x1.5", runeLuck: "x1.25", prism: "x1.05" } }
         ]
     },
     "Realm 4": {
@@ -451,10 +453,11 @@ const gameData = {
             { name: "Pro", maxLevel: 165000, baseOdds: 1.01, type: "Normal", maxStats: { bubbles: "x3", coral: "x3", oof: "x5", yang: "x16.5k" } },
             { name: "Very Pro", maxLevel: 150000, baseOdds: "500OcDe", type: "Normal", maxStats: { bubbles: "x3", coral: "x3", oof: "x501", sand: "x501", yin: "x7.5k" } },
             { name: "Insanely Pro", maxLevel: 150000, baseOdds: "500OcVt", type: "Normal", maxStats: { seaPoints: "x15", coral: "x5", pearl: "x1k", oof: "x1.25k", shovelDamage: "x500", yin: "x3k", yang: "x7.5k" } },
-            { name: "Dedicated Pro", maxLevel: 125000, baseOdds: "5.0e119", type: "Normal", maxStats: { pearl: "x750k", coral: "x62.5M", oil: "x750k", oof: "x1k", sand: "x20M", shovelDamage: "x50", yin: "x6.25k", yang: "x12.5k" } },
-            { name: "Awakened Pro", maxLevel: 100000, baseOdds: "1.5e149", type: "Normal", maxStats: { coral: "x10k", trashCash: "x10k", tierLuck: "x101", oof: "x251", yin: "x10k", yang: "x25k", runeLuck: "x10", coin: "x1k" } },
-            { name: "One of the Best", maxLevel: 200000, baseOdds: "5.0e155", type: "Normal", maxStats: { coral: "x50k", tierLuck: "x201", oof: "x126", yin: "x50k", yang: "x200k", runeLuck: "x2.5", runeBulk: "x2", coin: "x251" } },
-            { name: "The Best", maxLevel: 25000, baseOdds: "1.2e157", type: "Normal", maxStats: { coral: "x100k", tierLuck: "x501", oof: "x76", yin: "x12.5k", yang: "x50k", runeLuck: "x2.5", runeBulk: "x1.75", coin: "x501" } }
+            { name: "Dedicated Pro", maxLevel: 125000, baseOdds: "200OcTg", type: "Normal", maxStats: { pearl: "x750k", coral: "x62.5M", oil: "x750k", oof: "x1k", sand: "x20M", shovelDamage: "x50", yin: "x6.25k", yang: "x12.5k" } },
+            { name: "Awakened Pro", maxLevel: 100000, baseOdds: "50Ocqg", type: "Normal", maxStats: { coral: "x10k", trashCash: "x10k", tierLuck: "x101", oof: "x251", yin: "x10k", yang: "x25k", runeLuck: "x10", coin: "x1k" } },
+            { name: "One of the Best", maxLevel: 200000, baseOdds: "200Qg", type: "Normal", maxStats: { coral: "x50k", tierLuck: "x201", oof: "x126", yin: "x50k", yang: "x200k", runeLuck: "x2.5", runeBulk: "x2", coin: "x251" } },
+            { name: "The Best", maxLevel: 25000, baseOdds: "4UQg", type: "Normal", maxStats: { coral: "x100k", tierLuck: "x501", oof: "x76", yin: "x12.5k", yang: "x50k", runeLuck: "x2.5", runeBulk: "x1.75", coin: "x501" } },
+            { name: "Infinite Skill", maxLevel: "N/A", baseOdds: "690SxQg", type: "Normal", maxStats: { oof: "x51", tierLuck: "x20.09k", tierBulk: "x10", runeLuck: "x1.75", runeBulk: "x1.5", prism: "x1.05", coin: "x2M", cash: "x200k" } }
         ]
     },
     "Realm 6": {
@@ -552,7 +555,7 @@ const gameData = {
             { name: "Way of the Warrior", maxLevel: "N/A", baseOdds: "2.75OcQg", type: "Normal" },
             { name: "Fight Strategy", maxLevel: "N/A", baseOdds: "125Usg", type: "Normal" },
             { name: "Eternal Style", maxLevel: "N/A", baseOdds: "1000Usg", type: "Normal" },
-            { name: "Ultimate Style", maxLevel: "N/A", baseOdds: "625OcTg", type: "Noobinial" }
+            { name: "Ultimate Weapons", maxLevel: "N/A", baseOdds: "625OcTg", type: "Noobinial" }
         ],
         "Oni": [
             { name: "Horn", maxLevel: 100, baseOdds: 1.01, type: "Normal" },
