@@ -300,6 +300,17 @@ const gameData = {
             { name: "Galactic Shard", maxLevel: 100, baseOdds: "5QdVt", type: "Noobinial", maxStats: { gems: "x101", prism: "x1.05", oreDamage: "x1.5", oof: "x51", stars: "x2.5k", alienCash: "x201", planets: "x501", oreStats: "x2" } },
             { name: "Elemental Shard", maxLevel: 75, baseOdds: "100QdVt", type: "Noobinial", maxStats: { gems: "x189", tierLuck: "x4.75", knowledge: "x16", oreDamage: "x6", stars: "x150k", alienCash: "x151", planets: "x751", runeBulk: "x2" } },
             { name: "Dragon Shard", maxLevel: 50, baseOdds: "2QnVt", type: "Noobinial", maxStats: { gems: "x251", tierLuck: "x11", knowledge: "x26", oof: "x251", chips: "x26", alienCash: "x126", runeSpeed: "x1.5", runeBulk: "x1.75" } }
+        ],
+        "Winter": [
+            { name: "Icey", maxLevel: 145, baseOdds: 1.01, type: "Normal", maxStats: { oof: "x37.29", water: "x1.67k" } },
+            { name: "Snowflake", maxLevel: 150, baseOdds: "1OcVt", type: "Normal", maxStats: { oof: "x76", water: "x1.2k", ice: "x226" } },
+            { name: "Cold", maxLevel: 155, baseOdds: "10DTg", type: "Normal", maxStats: { oof: "x117", ice: "x776", water: "x195" } },
+            { name: "Freezing", maxLevel: 160, baseOdds: "100SxTg", type: "Normal", maxStats: { oof: "x161", water: "x2.4k", ice: "x33" } },
+            { name: "Frozen", maxLevel: 165, baseOdds: "1000qg", type: "Normal", maxStats: { oof: "x207", ice: "x496" } },
+            { name: "The North", maxLevel: 170, baseOdds: "10Qnqg", type: "Normal", maxStats: { oof: "x256", water: "x299", ice: "x341" } },
+            { name: "Snowman", maxLevel: 175, baseOdds: "100Noqg", type: "Normal", maxStats: { oof: "x307", ice: "x325", water: "x1.84k" } },
+            { name: "Ice Age", maxLevel: 180, baseOdds: "1QdQg", type: "Normal", maxStats: { oof: "x361", water: "x1.17k", ice: "x433" } },
+            { name: "Frozen Water", maxLevel: 185, baseOdds: "10OcQg", type: "Normal" },
         ]
     },
     "Realm 3": {
@@ -350,7 +361,8 @@ const gameData = {
             { name: "Giant Noob", maxLevel: 17500, baseOdds: "300QdVt", type: "Noobinial", maxStats: { oof: "x251", coin: "x176", shovelDamage: "x5k", spacePoints: "x1.75k", sand: "x17.5M", tierLuck: "x36", coral: "x17.5M" } },
             { name: "Colossal Noob", maxLevel: 12500, baseOdds: "1.5Tg", type: "Noobinial", maxStats: { oof: "x376", coin: "x251", shovelDamage: "x10k", coral: "x26", sand: "x6.25k", tierLuck: "x201", runeBulk: "x2", runeLuck: "x7.5" } },
             { name: "Biggest Noob of all time", maxLevel: 5000, baseOdds: "10Tg", type: "Noobinial", maxStats: { oof: "x2.5k", coin: "x501", coral: "x51", trashCash: "x500k", sand: "x5k", tierLuck: "x251", runeBulk: "x2.5", runeLuck: "x8.5" } },
-            { name: "The Ultimate Noob", maxLevel: 10000, baseOdds: "1QdTg", type: "Noobinial", maxStats: { oof: "x51", coin: "x1k", sand: "x10Qn", tierBulk: "x2", tierLuck: "x101", runeBulk: "x1.5", runeLuck: "x1.25", prism: "x1.05" } }
+            { name: "The Ultimate Noob", maxLevel: 10000, baseOdds: "1QdTg", type: "Noobinial", maxStats: { oof: "x51", coin: "x1k", sand: "x10Qn", tierBulk: "x2", tierLuck: "x101", runeBulk: "x1.5", runeLuck: "x1.25", prism: "x1.05" } },
+            { name: "The Worst", maxLevel: "N/A", baseOdds: "150OcTg", type: "Noobinial" }
         ]
     },
     "Realm 4": {
@@ -457,7 +469,8 @@ const gameData = {
             { name: "Awakened Pro", maxLevel: 100000, baseOdds: "50Ocqg", type: "Normal", maxStats: { coral: "x10k", trashCash: "x10k", tierLuck: "x101", oof: "x251", yin: "x10k", yang: "x25k", runeLuck: "x10", coin: "x1k" } },
             { name: "One of the Best", maxLevel: 200000, baseOdds: "200Qg", type: "Normal", maxStats: { coral: "x50k", tierLuck: "x201", oof: "x126", yin: "x50k", yang: "x200k", runeLuck: "x2.5", runeBulk: "x2", coin: "x251" } },
             { name: "The Best", maxLevel: 25000, baseOdds: "4UQg", type: "Normal", maxStats: { coral: "x100k", tierLuck: "x501", oof: "x76", yin: "x12.5k", yang: "x50k", runeLuck: "x2.5", runeBulk: "x1.75", coin: "x501" } },
-            { name: "Infinite Skill", maxLevel: "N/A", baseOdds: "690SxQg", type: "Normal", maxStats: { oof: "x51", tierLuck: "x20.09k", tierBulk: "x10", runeLuck: "x1.75", runeBulk: "x1.5", prism: "x1.05", coin: "x2M", cash: "x200k" } }
+            { name: "Infinite Skill", maxLevel: "N/A", baseOdds: "690SxQg", type: "Normal", maxStats: { oof: "x51", tierLuck: "x20.09k", tierBulk: "x10", runeLuck: "x1.75", runeBulk: "x1.5", prism: "x1.05", coin: "x2M", cash: "x200k" } },
+            { name: "The Absolute Best", maxLevel: "N/A", baseOdds: "200Tsg", type: "Normal" }
         ]
     },
     "Realm 6": {
