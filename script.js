@@ -312,6 +312,7 @@ const gameData = {
             { name: "Ice Age", maxLevel: 180, baseOdds: "1QdQg", type: "Normal", maxStats: { oof: "x361", water: "x1.17k", ice: "x433" } },
             { name: "Frozen Water", maxLevel: 185, baseOdds: "10OcQg", type: "Normal" },
             { name: "Winter Wonder", maxLevel: "N/A", baseOdds: "3Qdsg", type: "Normal" },
+            { name: "Frostwave", maxLevel: "N/A", baseOdds: "2qg", type: "Noobinial" }
         ],
         "Lumber Jack": [
             { name: "Tree", maxLevel: 170, baseOdds: 1.01, type: "Normal" },
@@ -324,6 +325,7 @@ const gameData = {
             { name: "Woodland", maxLevel: 205, baseOdds: "300OcQg", type: "Normal" },
             { name: "Stump", maxLevel: 210, baseOdds: "17.5Qdsg", type: "Normal" },
             { name: "Deepwood", maxLevel: 215, baseOdds: "200Qdsg", type: "Normal" },
+            { name: "Legend of the Woods", maxLevel: "N/A", baseOdds: "10qg", type: "Noobinial" }
         ]
     },
     "Realm 3": {
