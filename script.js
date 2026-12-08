@@ -311,6 +311,19 @@ const gameData = {
             { name: "Snowman", maxLevel: 175, baseOdds: "100Noqg", type: "Normal", maxStats: { oof: "x307", ice: "x325", water: "x1.84k" } },
             { name: "Ice Age", maxLevel: 180, baseOdds: "1QdQg", type: "Normal", maxStats: { oof: "x361", water: "x1.17k", ice: "x433" } },
             { name: "Frozen Water", maxLevel: 185, baseOdds: "10OcQg", type: "Normal" },
+            { name: "Winter Wonder", maxLevel: "N/A", baseOdds: "3Qdsg", type: "Normal" },
+        ],
+        "Lumber Jack": [
+            { name: "Tree", maxLevel: 170, baseOdds: 1.01, type: "Normal" },
+            { name: "Sap", maxLevel: 175, baseOdds: "20OcVt", type: "Normal" },
+            { name: "Log", maxLevel: 180, baseOdds: "35TTg", type: "Normal" },
+            { name: "Timber", maxLevel: 185, baseOdds: "60OcTg", type: "Normal" },
+            { name: "Stick", maxLevel: 190, baseOdds: "100Tqg", type: "Normal" },
+            { name: "Hardwood", maxLevel: 195, baseOdds: "150Ocqg", type: "Normal" },
+            { name: "Forest", maxLevel: 200, baseOdds: "225TQg", type: "Normal" },
+            { name: "Woodland", maxLevel: 205, baseOdds: "300OcQg", type: "Normal" },
+            { name: "Stump", maxLevel: 210, baseOdds: "17.5Qdsg", type: "Normal" },
+            { name: "Deepwood", maxLevel: 215, baseOdds: "200Qdsg", type: "Normal" },
         ]
     },
     "Realm 3": {
