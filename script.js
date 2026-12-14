@@ -312,7 +312,8 @@ const gameData = {
             { name: "Ice Age", maxLevel: 180, baseOdds: "1QdQg", type: "Normal", maxStats: { oof: "x361", water: "x1.17k", ice: "x433" } },
             { name: "Frozen Water", maxLevel: 185, baseOdds: "10OcQg", type: "Normal" },
             { name: "Winter Wonder", maxLevel: "N/A", baseOdds: "3Qdsg", type: "Normal" },
-            { name: "Frostwave", maxLevel: "N/A", baseOdds: "2qg", type: "Noobinial" }
+            { name: "Frostwave", maxLevel: "N/A", baseOdds: "2qg", type: "Noobinial" },
+            { name: "Absolute Zero", maxLevel: "N/A", baseOdds: "5qg", type: "Noobinial" }
         ],
         "Lumber Jack": [
             { name: "Tree", maxLevel: 170, baseOdds: 1.01, type: "Normal" },
@@ -325,7 +326,8 @@ const gameData = {
             { name: "Woodland", maxLevel: 205, baseOdds: "300OcQg", type: "Normal" },
             { name: "Stump", maxLevel: 210, baseOdds: "17.5Qdsg", type: "Normal" },
             { name: "Deepwood", maxLevel: 215, baseOdds: "200Qdsg", type: "Normal" },
-            { name: "Legend of the Woods", maxLevel: "N/A", baseOdds: "10qg", type: "Noobinial" }
+            { name: "Legend of the Woods", maxLevel: "N/A", baseOdds: "10qg", type: "Noobinial" },
+            { name: "Ashes of a God", maxLevel: "N/A", baseOdds: "30qg", type: "Noobinial" }
         ]
     },
     "Realm 3": {
@@ -660,10 +662,10 @@ const gameData = {
             { name: "Eldritch", maxLevel: 100, baseOdds: "150TDe", type: "Noobinial", maxStats: { candyCorn: "x51", halloweenSpeed: "x5", itemGenerator: "x6", spellBulk: "x2", spellLuck: "x1k", spells: "x10k", darkMagic: "x20k", halloweenBulk: "x36" } }
         ],
         "Thanksgiving": [
-            { name: "Harvest", maxLevel: 225, baseOdds: 1.05, type: "Normal", maxStats: { turkeyOof: "x79.7"} },
+            { name: "Harvest", maxLevel: 225, baseOdds: 1.05, type: "Normal", maxStats: { turkeyOof: "x79.7" } },
             { name: "Cranberry", maxLevel: 200, baseOdds: "20", type: "Normal", maxStats: { feathers: "x301", thanksgivingBulk: "+14" } },
-            { name: "Cornucopia", maxLevel: 175, baseOdds: "500", type: "Normal", maxStats: { turkeyOof: "x88.5", thanksgivingBulk: "+35", thanksgivingLuck: "x1.75"} },
-            { name: "Gravy", maxLevel: 175, baseOdds: "500k", type: "Normal", maxStats: { thanksgivingBulk: "+50", turkeyOof: "x1.75k", feathers: "x614", turkeyDamage: "x3"} },
+            { name: "Cornucopia", maxLevel: 175, baseOdds: "500", type: "Normal", maxStats: { turkeyOof: "x88.5", thanksgivingBulk: "+35", thanksgivingLuck: "x1.75" } },
+            { name: "Gravy", maxLevel: 175, baseOdds: "500k", type: "Normal", maxStats: { thanksgivingBulk: "+50", turkeyOof: "x1.75k", feathers: "x614", turkeyDamage: "x3" } },
             { name: "Pilgrim", maxLevel: 225, baseOdds: "15M", type: "Normal", maxStats: { turkeyOof: "x2.7k", feathers: "x282", thanksgivingBulk: "+100" } },
             { name: "Maple", maxLevel: 225, baseOdds: "850M", type: "Normal", maxStats: { turkeyOof: "x1.58k", feathers: "x395", turkeyDamage: "x2", thanksgivingBulk: "+100" } },
             { name: "Harvest King", maxLevel: "N/A", baseOdds: "1Qn", type: "Noobinial" },
@@ -680,6 +682,30 @@ const gameData = {
             { name: "Harvest Crown", maxLevel: 50, baseOdds: "15Qd", type: "Normal", maxStats: { feathers: "x176", turkeyDamage: "x6", turkeyOof: "x126", thanksgivingBulk: "+350" } },
             { name: "Thanksgiving", maxLevel: "N/A", baseOdds: "12.5Qn", type: "Noobinial" },
             { name: "Gratitude", maxLevel: "N/A", baseOdds: "3.5Sx", type: "Noobinial" }
+        ],
+        "Snow": [
+            { name: "Flake", maxLevel: 10, baseOdds: 1.05, type: "Normal", maxStats: { snow: "x11" } },
+            { name: "Drift", maxLevel: 10, baseOdds: "12.5", type: "Normal", maxStats: { snow: "x3.5" } },
+            { name: "Frost", maxLevel: 12, baseOdds: "100", type: "Normal", maxStats: { jingles: "x19", snow: "x2.1", christmasLuck: "x3.5" } },
+            { name: "Avalanche", maxLevel: 15, baseOdds: "10k", type: "Normal", maxStats: { snow: "x2", jingles: "x76", christmasLuck: "x1.5", christmasBulk: "+5" } },
+            { name: "Polar Vortex", maxLevel: "N/A", baseOdds: "15Qd", type: "Normal", maxStats: { snow: "x1.25", jingles: "x2", gifts: "x4.75", christmasBulk: "x2.5", christmasLuck: "x1.5" } },
+        ],
+        "Jingle": [
+            { name: "Chime", maxLevel: 10, baseOdds: 1.11, type: "Normal", maxStats: { jingles: "x6", snow: "x1.5", christmasBulk: "+10", christmasLuck: "x6" } },
+            { name: "Carol", maxLevel: 12, baseOdds: "150k", type: "Normal", maxStats: { jingles: "x13", christmasBulk: "+25", christmasLuck: "x3" } },
+            { name: "Sleighbell", maxLevel: 15, baseOdds: "800k", type: "Normal", maxStats: { jingles: "x12.3", christmasBulk: "+50" } },
+            { name: "Choir", maxLevel: 14, baseOdds: "3M", type: "Normal", maxStats: { jingles: "x18.5", christmasLuck: "x1.5" } },
+            { name: "Harmony", maxLevel: 10, baseOdds: "50M", type: "Normal", maxStats: { jingles: "x23.5", snow: "x1.5", christmasBulk: "+150" } },
+            { name: "Mega Bell", maxLevel: "N/A", baseOdds: "225Qd", type: "Normal" }
+        ],
+        "Gift": [
+            { name: "Ribbon", maxLevel: 10, baseOdds: 1.11, type: "Normal", maxStats: { gifts: "x8", jingles: "x46", snow: "x1.8" } },
+            { name: "Wrapping", maxLevel: 15, baseOdds: "1M", type: "Normal", maxStats: { gifts: "x12.3", jingles: "x12.3", christmasBulk: "+750" } },
+            { name: "Stocking", maxLevel: 12, baseOdds: "50M", type: "Normal", maxStats: { gifts: "x7", snow: "x2.5", christmasBulk: "+900" } },
+            { name: "Present", maxLevel: 10, baseOdds: "50B", type: "Normal", maxStats: { gifts: "x16", snow: "x2", jingles: "x4.5", christmasLuck: "x1.75", christmasBulk: "+1.5k" } },
+            { name: "Hamper", maxLevel: 25, baseOdds: "325B", type: "Normal", maxStats: { snow: "x1.5", jingles: "x26", gifts: "x22.3", christmasLuck: "x2", christmasBulk: "+7.5k" } },
+            { name: "Santa's Sack", maxLevel: 50, baseOdds: "2T", type: "Normal", maxStats: { snow: "x26", jingles: "x51", gifts: "x26", christmasBulk: "+25k", christmasLuck: "x2" } },
+            { name: "Christmas Miracle", maxLevel: "N/A", baseOdds: "3.5Qn", type: "Normal" },
         ]
     }
 };
@@ -731,6 +757,18 @@ const thanksgivingRpsOutput = document.getElementById("thanksgivingRpsOutput");
 const thanksgivingControls = document.getElementById("thanksgivingControls");
 const thanksgivingMetrics = document.getElementById("thanksgivingMetrics");
 
+const christmasSpeedInput = document.getElementById("christmasSpeedSec");
+const christmasSpeedBoost = document.getElementById("christmasSpeedBoost");
+const christmasBulkInput = document.getElementById("christmasBulk");
+const christmasBulkBoost = document.getElementById("christmasBulkBoost");
+const christmasLuckInput = document.getElementById("christmasLuck");
+const christmasLuckBoost = document.getElementById("christmasLuckBoost");
+const christmasHideInstantToggle = document.getElementById("christmasHideInstantToggle");
+const christmasRpsOutput = document.getElementById("christmasRpsOutput");
+
+const christmasControls = document.getElementById("christmasControls");
+const christmasMetrics = document.getElementById("christmasMetrics");
+
 let activeRealm = "";
 let activeCategory = "";
 
@@ -772,6 +810,17 @@ function saveInputsToStorage() {
 
     localStorage.setItem("active_realm", activeRealm);
     localStorage.setItem("active_category", activeCategory);
+
+    localStorage.setItem("christmas_speedSec", christmasSpeedInput ? christmasSpeedInput.value : "");
+    localStorage.setItem("christmas_speedBoost", christmasSpeedBoost ? christmasSpeedBoost.checked : false);
+    localStorage.setItem("christmas_bulk", christmasBulkInput ? christmasBulkInput.value : "");
+    localStorage.setItem("christmas_bulkBoost", christmasBulkBoost ? christmasBulkBoost.checked : false);
+    localStorage.setItem("christmas_luck", christmasLuckInput ? christmasLuckInput.value : "");
+    localStorage.setItem("christmas_luckBoost", christmasLuckBoost ? christmasLuckBoost.checked : false);
+    if (christmasHideInstantToggle) localStorage.setItem("christmas_hideInstant", christmasHideInstantToggle.checked);
+
+    localStorage.setItem("active_realm", activeRealm);
+    localStorage.setItem("active_category", activeCategory);
 }
 
 function loadSavedInputs() {
@@ -806,6 +855,14 @@ function loadSavedInputs() {
     if (thanksgivingLuckInput && localStorage.getItem("thanksgiving_luck") !== null) thanksgivingLuckInput.value = localStorage.getItem("thanksgiving_luck");
     if (thanksgivingLuckBoost && localStorage.getItem("thanksgiving_luckBoost") !== null) thanksgivingLuckBoost.checked = localStorage.getItem("thanksgiving_luckBoost") === "true";
     if (thanksgivingHideInstantToggle && localStorage.getItem("thanksgiving_hideInstant") !== null) thanksgivingHideInstantToggle.checked = localStorage.getItem("thanksgiving_hideInstant") === "true";
+
+    if (christmasSpeedInput && localStorage.getItem("christmas_speedSec") !== null) christmasSpeedInput.value = localStorage.getItem("christmas_speedSec");
+    if (christmasSpeedBoost && localStorage.getItem("christmas_speedBoost") !== null) christmasSpeedBoost.checked = localStorage.getItem("christmas_speedBoost") === "true";
+    if (christmasBulkInput && localStorage.getItem("christmas_bulk") !== null) christmasBulkInput.value = localStorage.getItem("christmas_bulk");
+    if (christmasBulkBoost && localStorage.getItem("christmas_bulkBoost") !== null) christmasBulkBoost.checked = localStorage.getItem("christmas_bulkBoost") === "true";
+    if (christmasLuckInput && localStorage.getItem("christmas_luck") !== null) christmasLuckInput.value = localStorage.getItem("christmas_luck");
+    if (christmasLuckBoost && localStorage.getItem("christmas_luckBoost") !== null) christmasLuckBoost.checked = localStorage.getItem("christmas_luckBoost") === "true";
+    if (christmasHideInstantToggle && localStorage.getItem("christmas_hideInstant") !== null) christmasHideInstantToggle.checked = localStorage.getItem("christmas_hideInstant") === "true";
 }
 
 function initRealms() {
@@ -863,22 +920,26 @@ const halloweenMetrics = document.getElementById("halloweenMetrics");
 function calculate() {
     const isHalloweenCategory = ["spooky", "pumpkin", "witch"].includes(activeCategory.toLowerCase());
     const isThanksgivingCategory = ["thanksgiving", "turkey"].includes(activeCategory.toLowerCase());
+    const isChristmasCategory = ["snow", "jingle", "gift"].includes(activeCategory.toLowerCase());
     const isPrismCategory = activeCategory.toLowerCase().includes("prism");
 
     // Toggle Dynamic Backgrounds
     document.body.classList.toggle("halloween-active", isHalloweenCategory);
     document.body.classList.toggle("thanksgiving-active", isThanksgivingCategory);
+    document.body.classList.toggle("christmas-active", isChristmasCategory);
 
     // Toggle Input Panel Visibility
-    const isEventCategory = isHalloweenCategory || isThanksgivingCategory;
+    const isEventCategory = isHalloweenCategory || isThanksgivingCategory || isChristmasCategory;
     if (standardControls) standardControls.style.display = isEventCategory ? "none" : "block";
     if (halloweenControls) halloweenControls.style.display = isHalloweenCategory ? "block" : "none";
     if (thanksgivingControls) thanksgivingControls.style.display = isThanksgivingCategory ? "block" : "none";
+    if (christmasControls) christmasControls.style.display = isChristmasCategory ? "block" : "none";
 
     // Toggle Metric Box Visibility
     if (standardPrismMetrics) standardPrismMetrics.style.display = isEventCategory ? "none" : "block";
     if (halloweenMetrics) halloweenMetrics.style.display = isHalloweenCategory ? "block" : "none";
     if (thanksgivingMetrics) thanksgivingMetrics.style.display = isThanksgivingCategory ? "block" : "none";
+    if (christmasMetrics) christmasMetrics.style.display = isChristmasCategory ? "block" : "none";
 
     // 1. Calculate Standard Rune Stats
     let rawSpeedSec = parseFloat(speedInput.value);
@@ -912,11 +973,20 @@ function calculate() {
     let thanksFinalLuck = parseSuffixNumber(thanksgivingLuckInput?.value) * (thanksgivingLuckBoost?.checked ? 2.0 : 1.0);
     const thanksTotalRps = thanksFinalSpeed * thanksFinalBulk;
 
+    // 5. Calculate Christmas Stats
+    let rawChristmasSpeedSec = parseFloat(christmasSpeedInput?.value || 0.2);
+    if (isNaN(rawChristmasSpeedSec) || rawChristmasSpeedSec < 0.05) rawChristmasSpeedSec = 0.05;
+    let christmasFinalSpeed = (1 / rawChristmasSpeedSec) * (christmasSpeedBoost?.checked ? 2.0 : 1.0);
+    let christmasFinalBulk = parseSuffixNumber(christmasBulkInput?.value) * (christmasBulkBoost?.checked ? 2.0 : 1.0);
+    let christmasFinalLuck = parseSuffixNumber(christmasLuckInput?.value) * (christmasLuckBoost?.checked ? 2.0 : 1.0);
+    const christmasTotalRps = christmasFinalSpeed * christmasFinalBulk;
+
     // Update RPS Displays
     if (rpsOutput) rpsOutput.innerText = formatSuffixNumber(runeTotalRps);
     if (prismRpsOutput) prismRpsOutput.innerText = formatSuffixNumber(prismTotalRps);
     if (halloweenRpsOutput) halloweenRpsOutput.innerText = formatSuffixNumber(hallowTotalRps);
     if (thanksgivingRpsOutput) thanksgivingRpsOutput.innerText = formatSuffixNumber(thanksTotalRps);
+    if (christmasRpsOutput) christmasRpsOutput.innerText = formatSuffixNumber(christmasTotalRps);
 
     if (!activeRealm || !activeCategory || !gameData[activeRealm] || !gameData[activeRealm][activeCategory]) {
         if (runeResultContainer) runeResultContainer.innerHTML = "";
@@ -926,13 +996,15 @@ function calculate() {
     const itemsList = gameData[activeRealm][activeCategory];
     if (!itemsList || itemsList.length === 0) return;
 
-    const shouldHideInstant = isThanksgivingCategory
-        ? (thanksgivingHideInstantToggle ? thanksgivingHideInstantToggle.checked : false)
-        : isHalloweenCategory
-            ? (halloweenHideInstantToggle ? halloweenHideInstantToggle.checked : false)
-            : isPrismCategory
-                ? (prismHideInstantToggle ? prismHideInstantToggle.checked : false)
-                : (hideInstantToggle ? hideInstantToggle.checked : false);
+    const shouldHideInstant = isChristmasCategory
+        ? (christmasHideInstantToggle ? christmasHideInstantToggle.checked : false)
+        : isThanksgivingCategory
+            ? (thanksgivingHideInstantToggle ? thanksgivingHideInstantToggle.checked : false)
+            : isHalloweenCategory
+                ? (halloweenHideInstantToggle ? halloweenHideInstantToggle.checked : false)
+                : isPrismCategory
+                    ? (prismHideInstantToggle ? prismHideInstantToggle.checked : false)
+                    : (hideInstantToggle ? hideInstantToggle.checked : false);
 
     let htmlOutput = "";
 
@@ -940,7 +1012,10 @@ function calculate() {
         const isNoobinial = item.type.toLowerCase().includes("noobinial");
 
         let currentLuck, currentRps;
-        if (isThanksgivingCategory) {
+        if (isChristmasCategory) {
+            currentLuck = christmasFinalLuck;
+            currentRps = christmasTotalRps;
+        } else if (isThanksgivingCategory) {
             currentLuck = thanksFinalLuck;
             currentRps = thanksTotalRps;
         } else if (isHalloweenCategory) {
@@ -1053,6 +1128,11 @@ function calculate() {
             pies: "Max Pies",
             thanksgivingLuck: "Max Thanksgiving Luck",
             thanksgivingBulk: "Max Thanksgiving Bulk",
+            snow: "Max Snow",
+            jingles: "Max Jingles",
+            gifts: "Max Gifts",
+            christmasLuck: "Max Christmas Luck",
+            christmasBulk: "Max Christmas Bulk",
         };
 
         // Dynamically build stat rows for stats that exist in gameData
@@ -1151,6 +1231,23 @@ if (thanksgivingSpeedInput) {
     thanksgivingSpeedInput.addEventListener("blur", () => {
         if (parseFloat(thanksgivingSpeedInput.value) < 0.05 || isNaN(parseFloat(thanksgivingSpeedInput.value))) {
             thanksgivingSpeedInput.value = "0.05";
+            calculate();
+        }
+    });
+}
+
+[christmasSpeedInput, christmasSpeedBoost, christmasBulkInput, christmasBulkBoost, christmasLuckInput, christmasLuckBoost, christmasHideInstantToggle
+].forEach(el => {
+    if (el) {
+        el.addEventListener("input", calculate);
+        el.addEventListener("change", calculate);
+    }
+});
+
+if (christmasSpeedInput) {
+    christmasSpeedInput.addEventListener("blur", () => {
+        if (parseFloat(christmasSpeedInput.value) < 0.05 || isNaN(parseFloat(christmasSpeedInput.value))) {
+            christmasSpeedInput.value = "0.05";
             calculate();
         }
     });
